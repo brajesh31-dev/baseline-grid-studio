@@ -1,0 +1,2 @@
+# Contributing
+Provide original graphic layouts and independently written fictional descriptions. Preserve the actual geometry model, matching source option roster and CSS variant mapping. No architectural or manufacturing instructions, real client claims, copied designs or third-party art. Regenerate and verify all source; report genuine browser tests separately from synthetic DOM evidence. Maintain accessible labels, visible readouts and local-only behaviour.
