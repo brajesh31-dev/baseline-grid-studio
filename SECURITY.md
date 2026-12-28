@@ -1,0 +1,2 @@
+# Security
+Static fictional graphic studio with no account, credentials, backend, storage, uploads/downloads, real client data, forms, analytics, external runtime connections or media. Preset IDs and numeric choices are bounded to known values. CSS uses predefined data-attribute rules. Source content is escaped. CSP blocks forms, connections and objects; SVG verification rejects embedded/nonlocal content and event attributes. Report genuine defects privately with synthetic examples; never include personal data or disable checks.
