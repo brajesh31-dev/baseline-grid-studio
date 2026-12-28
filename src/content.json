@@ -1,0 +1,9 @@
+{
+ "base":"https://brajesh31-dev.github.io/baseline-grid-studio/",
+ "studies":[
+ {"id":"two-field","number":"01","title":"Two fields","label":"2 columns / Broad opening","columns":2,"width":480,"gutter":16,"span":2,"summary":"A fictional graphic study of two generous columns and one full-width feature.","note":"A wide opening can occupy the whole pair while smaller elements sit in separate fields. The drawing explores the relationship between a shared baseline and a deliberately interrupted column."},
+ {"id":"three-voice","number":"02","title":"Three voices","label":"3 columns / Unequal emphasis","columns":3,"width":640,"gutter":24,"span":2,"summary":"A fictional editorial layout where a two-column feature sits beside a narrower note.","note":"The feature spans two units, leaving an independent third column. Changing the gap alters both the visual breathing space and the calculated available width; the grid bench demonstrates that exact relationship."},
+ {"id":"four-register","number":"03","title":"Four registers","label":"4 columns / Repeated rhythm","columns":4,"width":800,"gutter":16,"span":3,"summary":"A conceptual graphic arrangement balancing a broad feature with repeated secondary units.","note":"The four repeated positions establish regularity without making all content equal. A broad feature uses multiple adjacent columns, while the remaining elements keep a one-column rhythm."},
+ {"id":"six-line","number":"04","title":"Six lines","label":"6 columns / Fine intervals","columns":6,"width":960,"gutter":24,"span":4,"summary":"An imagined layout system of fine columns and a deliberately wider highlighted module.","note":"Increasing the number of columns changes the available width per unit. This is a graphic layout exercise, not a measured architectural drawing or a physical construction specification."}
+ ]
+}
