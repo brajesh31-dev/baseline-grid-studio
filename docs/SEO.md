@@ -1,0 +1,2 @@
+# Canonical metadata
+The catalogue base URL controls internal paths, canonical and sitemap. Nine canonical routes include independent titles/descriptions and Open Graph title/description. Custom 404 has noindex and no canonical. Study query initializes the bench but canonical remains the bench route. Preserve stable study IDs. Do not add real architectural project data, construction specifications, client endorsements or commercial schema: the studio is fictional.
