@@ -1,0 +1,2 @@
+# Deployment draft
+Configure actual project-prefix base URL and regenerate. Pages workflow runs deterministic/static, model, actual app synthetic DOM, HTTP and genuine installed Chrome before producing verified artifact. Separate main-only deployment has narrow Pages/id-token permissions. CodeQL scans JavaScript, Python and Actions. Address actual findings without weakening checks. Owner configuration and successful hosted browser verification are required. No release, registry, licence grant, commercial services or public action is included in this draft.
